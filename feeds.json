@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T08:46:51.612Z",
+  "generatedAt": "2027-01-01T16:59:51.256Z",
   "site": "https://sietekmalut.github.io/rss-anywhere/",
-  "ok": 38,
-  "failed": 26,
-  "buildMs": 44077,
+  "ok": 37,
+  "failed": 27,
+  "buildMs": 27701,
   "feeds": [
     {
       "id": "github-blog-d9c39a",
@@ -16,8 +16,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/github-blog-d9c39a.json",
       "bytes": 211633,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:08.919Z",
-      "elapsedMs": 1377,
+      "updatedAt": "2027-01-01T16:59:24.501Z",
+      "elapsedMs": 940,
       "error": null
     },
     {
@@ -29,10 +29,10 @@
       "source": "html",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kompas-com-c667a3.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kompas-com-c667a3.json",
-      "bytes": 17780,
+      "bytes": 17612,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:11.225Z",
-      "elapsedMs": 3626,
+      "updatedAt": "2027-01-01T16:59:28.462Z",
+      "elapsedMs": 4847,
       "error": null
     },
     {
@@ -44,10 +44,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/terbitmalut-com-859a30.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/terbitmalut-com-859a30.json",
-      "bytes": 55834,
+      "bytes": 57450,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:12.985Z",
-      "elapsedMs": 5384,
+      "updatedAt": "2027-01-01T16:59:28.132Z",
+      "elapsedMs": 4516,
       "error": null
     },
     {
@@ -60,8 +60,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:09.788Z",
-      "elapsedMs": 2186,
+      "updatedAt": "2027-01-01T16:59:25.270Z",
+      "elapsedMs": 1652,
       "error": "Sumber membalas HTTP 400."
     },
     {
@@ -74,8 +74,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:31.537Z",
-      "elapsedMs": 23933,
+      "updatedAt": "2027-01-01T16:59:51.255Z",
+      "elapsedMs": 27636,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item"
     },
     {
@@ -87,10 +87,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/cermat-co-id-d197d4.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/cermat-co-id-d197d4.json",
-      "bytes": 72933,
+      "bytes": 70497,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:13.600Z",
-      "elapsedMs": 5995,
+      "updatedAt": "2027-01-01T16:59:28.294Z",
+      "elapsedMs": 4674,
       "error": null
     },
     {
@@ -103,8 +103,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:09.399Z",
-      "elapsedMs": 1793,
+      "updatedAt": "2027-01-01T16:59:25.212Z",
+      "elapsedMs": 1591,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -118,8 +118,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/portalmalut-com-ec5d73.json",
       "bytes": 51637,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:11.005Z",
-      "elapsedMs": 3398,
+      "updatedAt": "2027-01-01T16:59:28.077Z",
+      "elapsedMs": 4455,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-22T22:37:30.527Z",
-      "elapsedMs": 1468,
+      "elapsedMs": 1609,
       "error": "Gagal mengambil halaman: fetch failed",
       "stale": true
     },
@@ -149,8 +149,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:09.236Z",
-      "elapsedMs": 1627,
+      "updatedAt": "2027-01-01T16:59:25.202Z",
+      "elapsedMs": 1577,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -162,10 +162,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/malutline-com-9935f7.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/malutline-com-9935f7.json",
-      "bytes": 16529,
+      "bytes": 16381,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:14.432Z",
-      "elapsedMs": 6821,
+      "updatedAt": "2027-01-01T16:59:30.303Z",
+      "elapsedMs": 6677,
       "error": null
     },
     {
@@ -179,8 +179,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/mimbarkieraha-com-6f476a.json",
       "bytes": 152785,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:09.380Z",
-      "elapsedMs": 1768,
+      "updatedAt": "2027-01-01T16:59:25.031Z",
+      "elapsedMs": 1404,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-25T01:58:43.503Z",
-      "elapsedMs": 10155,
+      "elapsedMs": 10163,
       "error": "Sumber tidak merespons dalam 10 detik.",
       "stale": true
     },
@@ -211,8 +211,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/radarmalut-com-e8f7ee.json",
       "bytes": 35713,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:13.850Z",
-      "elapsedMs": 4774,
+      "updatedAt": "2027-01-01T16:59:27.820Z",
+      "elapsedMs": 2789,
       "error": null
     },
     {
@@ -224,10 +224,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/narasitimur-id-206317.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/narasitimur-id-206317.json",
-      "bytes": 32039,
+      "bytes": 32804,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:12.291Z",
-      "elapsedMs": 3055,
+      "updatedAt": "2027-01-01T16:59:27.951Z",
+      "elapsedMs": 2749,
       "error": null
     },
     {
@@ -243,7 +243,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2027-01-01T01:29:08.032Z",
-      "elapsedMs": 2057,
+      "elapsedMs": 2113,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item",
       "stale": true
     },
@@ -258,8 +258,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/tivanews-com-e36d53.json",
       "bytes": 49698,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:12.687Z",
-      "elapsedMs": 3288,
+      "updatedAt": "2027-01-01T16:59:27.861Z",
+      "elapsedMs": 2629,
       "error": null
     },
     {
@@ -275,7 +275,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-22T22:37:31.723Z",
-      "elapsedMs": 1371,
+      "elapsedMs": 1489,
       "error": "Gagal mengambil halaman: fetch failed",
       "stale": true
     },
@@ -292,7 +292,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-29T08:56:09.420Z",
-      "elapsedMs": 8890,
+      "elapsedMs": 10124,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item",
       "stale": true
     },
@@ -307,8 +307,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/buletinmalut-com-a4994e.json",
       "bytes": 40001,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:14.201Z",
-      "elapsedMs": 3042,
+      "updatedAt": "2027-01-01T16:59:28.557Z",
+      "elapsedMs": 1232,
       "error": null
     },
     {
@@ -320,10 +320,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/lintaskieraha-com-0f79f6.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/lintaskieraha-com-0f79f6.json",
-      "bytes": 62171,
+      "bytes": 59071,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:13.554Z",
-      "elapsedMs": 2329,
+      "updatedAt": "2027-01-01T16:59:29.468Z",
+      "elapsedMs": 1648,
       "error": null
     },
     {
@@ -336,8 +336,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:12.104Z",
-      "elapsedMs": 667,
+      "updatedAt": "2027-01-01T16:59:28.084Z",
+      "elapsedMs": 223,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -351,8 +351,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/pojoklima-com-293044.json",
       "bytes": 47832,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:14.557Z",
-      "elapsedMs": 2453,
+      "updatedAt": "2027-01-01T16:59:29.908Z",
+      "elapsedMs": 1957,
       "error": null
     },
     {
@@ -366,8 +366,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/jarumsatu-com-9092e4.json",
       "bytes": 76687,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:14.166Z",
-      "elapsedMs": 1875,
+      "updatedAt": "2027-01-01T16:59:29.405Z",
+      "elapsedMs": 1327,
       "error": null
     },
     {
@@ -381,9 +381,11 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/detikmalut-com-ffb6e1.json",
       "bytes": 225735,
       "validated": true,
+      "carried": true,
       "updatedAt": "2027-01-01T08:46:13.794Z",
-      "elapsedMs": 1107,
-      "error": null
+      "elapsedMs": 1686,
+      "error": "Sumber membatasi jumlah permintaan (HTTP 429).",
+      "stale": true
     },
     {
       "id": "sidikkasus-co-id-c50333",
@@ -394,13 +396,11 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/sidikkasus-co-id-c50333.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/sidikkasus-co-id-c50333.json",
-      "bytes": 47909,
+      "bytes": 50416,
       "validated": true,
-      "carried": true,
-      "updatedAt": "2026-12-31T12:34:47.401Z",
-      "elapsedMs": 38625,
-      "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item",
-      "stale": true
+      "updatedAt": "2027-01-01T16:59:35.921Z",
+      "elapsedMs": 7789,
+      "error": null
     },
     {
       "id": "infopulau-com-cdda59",
@@ -415,7 +415,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-20T20:54:05.576Z",
-      "elapsedMs": 3170,
+      "elapsedMs": 2896,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item",
       "stale": true
     },
@@ -429,8 +429,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:13.837Z",
-      "elapsedMs": 236,
+      "updatedAt": "2027-01-01T16:59:29.000Z",
+      "elapsedMs": 538,
       "error": "Gagal mengambil halaman: fetch failed"
     },
     {
@@ -446,7 +446,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-22T22:37:35.563Z",
-      "elapsedMs": 637,
+      "elapsedMs": 924,
       "error": "Gagal mengambil halaman: fetch failed",
       "stale": true
     },
@@ -461,8 +461,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/seputarmalut-id-c21dd5.json",
       "bytes": 54438,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:17.222Z",
-      "elapsedMs": 3385,
+      "updatedAt": "2027-01-01T16:59:32.630Z",
+      "elapsedMs": 3630,
       "error": null
     },
     {
@@ -476,8 +476,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/madingkota-com-337ad1.json",
       "bytes": 46320,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:17.169Z",
-      "elapsedMs": 3319,
+      "updatedAt": "2027-01-01T16:59:32.047Z",
+      "elapsedMs": 2642,
       "error": null
     },
     {
@@ -489,10 +489,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/detikharianpos-com-97b985.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/detikharianpos-com-97b985.json",
-      "bytes": 73844,
+      "bytes": 76701,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:16.039Z",
-      "elapsedMs": 1873,
+      "updatedAt": "2027-01-01T16:59:30.717Z",
+      "elapsedMs": 1249,
       "error": null
     },
     {
@@ -505,8 +505,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:15.690Z",
-      "elapsedMs": 1489,
+      "updatedAt": "2027-01-01T16:59:30.050Z",
+      "elapsedMs": 569,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -518,10 +518,10 @@
       "source": "sitemap",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/suara-com-16be64.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/suara-com-16be64.json",
-      "bytes": 9757,
+      "bytes": 9939,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:18.774Z",
-      "elapsedMs": 4343,
+      "updatedAt": "2027-01-01T16:59:32.982Z",
+      "elapsedMs": 3212,
       "error": null
     },
     {
@@ -537,7 +537,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-06T00:21:33.278Z",
-      "elapsedMs": 750,
+      "elapsedMs": 510,
       "error": "Sumber menolak akses (HTTP 403).",
       "stale": true
     },
@@ -552,8 +552,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/jazirahnusantara-com-d98ca1.json",
       "bytes": 67168,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:18.343Z",
-      "elapsedMs": 3786,
+      "updatedAt": "2027-01-01T16:59:34.903Z",
+      "elapsedMs": 4853,
       "error": null
     },
     {
@@ -566,8 +566,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:22.219Z",
-      "elapsedMs": 7037,
+      "updatedAt": "2027-01-01T16:59:36.631Z",
+      "elapsedMs": 6328,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item"
     },
     {
@@ -581,8 +581,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/ufuktimur-com-60f716.json",
       "bytes": 46068,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:17.037Z",
-      "elapsedMs": 1347,
+      "updatedAt": "2027-01-01T16:59:31.772Z",
+      "elapsedMs": 1354,
       "error": null
     },
     {
@@ -594,10 +594,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/halmaheraraya-id-63c19e.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/halmaheraraya-id-63c19e.json",
-      "bytes": 46588,
+      "bytes": 48251,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:21.769Z",
-      "elapsedMs": 5730,
+      "updatedAt": "2027-01-01T16:59:36.167Z",
+      "elapsedMs": 5450,
       "error": null
     },
     {
@@ -610,8 +610,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:17.204Z",
-      "elapsedMs": 480,
+      "updatedAt": "2027-01-01T16:59:31.943Z",
+      "elapsedMs": 752,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -627,7 +627,7 @@
       "validated": true,
       "carried": true,
       "updatedAt": "2026-12-08T16:05:42.145Z",
-      "elapsedMs": 1119,
+      "elapsedMs": 930,
       "error": "Sumber membalas HTTP 500.",
       "stale": true
     },
@@ -640,10 +640,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/inilahtimur-com-f97fa8.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/inilahtimur-com-f97fa8.json",
-      "bytes": 39224,
+      "bytes": 38100,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:18.610Z",
-      "elapsedMs": 1441,
+      "updatedAt": "2027-01-01T16:59:33.388Z",
+      "elapsedMs": 1445,
       "error": null
     },
     {
@@ -656,8 +656,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:18.773Z",
-      "elapsedMs": 1569,
+      "updatedAt": "2027-01-01T16:59:33.565Z",
+      "elapsedMs": 1518,
       "error": "Sumber membalas HTTP 400."
     },
     {
@@ -671,8 +671,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/cerminhalmahera-com-7886be.json",
       "bytes": 26442,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:19.029Z",
-      "elapsedMs": 1807,
+      "updatedAt": "2027-01-01T16:59:33.883Z",
+      "elapsedMs": 1253,
       "error": null
     },
     {
@@ -686,8 +686,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/tendensi-id-0a3d70.json",
       "bytes": 45502,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:20.080Z",
-      "elapsedMs": 1923,
+      "updatedAt": "2027-01-01T16:59:34.663Z",
+      "elapsedMs": 1961,
       "error": null
     },
     {
@@ -699,10 +699,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kierahapost-com-96d5d9.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kierahapost-com-96d5d9.json",
-      "bytes": 42712,
+      "bytes": 41072,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:26.421Z",
-      "elapsedMs": 8079,
+      "updatedAt": "2027-01-01T16:59:36.556Z",
+      "elapsedMs": 3574,
       "error": null
     },
     {
@@ -715,8 +715,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:19.129Z",
-      "elapsedMs": 519,
+      "updatedAt": "2027-01-01T16:59:33.968Z",
+      "elapsedMs": 580,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -729,8 +729,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:19.516Z",
-      "elapsedMs": 743,
+      "updatedAt": "2027-01-01T16:59:33.985Z",
+      "elapsedMs": 420,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -744,8 +744,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/tvrinews-com-20ef9f.json",
       "bytes": 6119,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:22.789Z",
-      "elapsedMs": 4015,
+      "updatedAt": "2027-01-01T16:59:37.731Z",
+      "elapsedMs": 3848,
       "error": null
     },
     {
@@ -753,14 +753,14 @@
       "url": "https://nasional.tvrinews.com/",
       "title": "TVRI News",
       "siteUrl": "https://nasional.tvrinews.com/",
-      "count": 8,
+      "count": 20,
       "source": "sitemap",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/nasional-tvrinews-com-8a2aa9.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/nasional-tvrinews-com-8a2aa9.json",
-      "bytes": 4107,
+      "bytes": 8444,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:23.900Z",
-      "elapsedMs": 4871,
+      "updatedAt": "2027-01-01T16:59:39.681Z",
+      "elapsedMs": 5713,
       "error": null
     },
     {
@@ -772,10 +772,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/republika-co-id-63949a.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/republika-co-id-63949a.json",
-      "bytes": 26015,
+      "bytes": 25249,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:21.644Z",
-      "elapsedMs": 2570,
+      "updatedAt": "2027-01-01T16:59:36.278Z",
+      "elapsedMs": 2293,
       "error": null
     },
     {
@@ -787,10 +787,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/okezone-com-993015.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/okezone-com-993015.json",
-      "bytes": 34547,
+      "bytes": 34850,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:20.455Z",
-      "elapsedMs": 1326,
+      "updatedAt": "2027-01-01T16:59:35.504Z",
+      "elapsedMs": 841,
       "error": null
     },
     {
@@ -802,10 +802,10 @@
       "source": "sitemap",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kumparan-com-db71bd.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/kumparan-com-db71bd.json",
-      "bytes": 11870,
+      "bytes": 11731,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:25.701Z",
-      "elapsedMs": 6185,
+      "updatedAt": "2027-01-01T16:59:40.112Z",
+      "elapsedMs": 5448,
       "error": null
     },
     {
@@ -818,8 +818,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:20.254Z",
-      "elapsedMs": 358,
+      "updatedAt": "2027-01-01T16:59:35.080Z",
+      "elapsedMs": 177,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -831,10 +831,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/beritanow-com-259e22.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/beritanow-com-259e22.json",
-      "bytes": 39234,
+      "bytes": 39089,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:21.434Z",
-      "elapsedMs": 1354,
+      "updatedAt": "2027-01-01T16:59:36.515Z",
+      "elapsedMs": 1435,
       "error": null
     },
     {
@@ -846,10 +846,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/poskomalut-com-59cf5b.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/poskomalut-com-59cf5b.json",
-      "bytes": 14946,
+      "bytes": 14854,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:22.042Z",
-      "elapsedMs": 1788,
+      "updatedAt": "2027-01-01T16:59:37.217Z",
+      "elapsedMs": 1713,
       "error": null
     },
     {
@@ -863,8 +863,8 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/okebaik-id-29eba1.json",
       "bytes": 68665,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:23.098Z",
-      "elapsedMs": 2643,
+      "updatedAt": "2027-01-01T16:59:38.962Z",
+      "elapsedMs": 3041,
       "error": null
     },
     {
@@ -878,9 +878,11 @@
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/detikhalmahera-com-cd8830.json",
       "bytes": 83279,
       "validated": true,
+      "carried": true,
       "updatedAt": "2027-01-01T08:46:26.556Z",
-      "elapsedMs": 5121,
-      "error": null
+      "elapsedMs": 10165,
+      "error": "Sumber tidak merespons dalam 10 detik.",
+      "stale": true
     },
     {
       "id": "rri-co-id-ternate-397c24",
@@ -892,8 +894,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:21.817Z",
-      "elapsedMs": 173,
+      "updatedAt": "2027-01-01T16:59:36.441Z",
+      "elapsedMs": 163,
       "error": "Sumber menolak akses (HTTP 403)."
     },
     {
@@ -905,10 +907,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/klikfakta-id-05dfda.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/klikfakta-id-05dfda.json",
-      "bytes": 54197,
+      "bytes": 51483,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:24.137Z",
-      "elapsedMs": 2368,
+      "updatedAt": "2027-01-01T16:59:38.615Z",
+      "elapsedMs": 2174,
       "error": null
     },
     {
@@ -920,10 +922,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/malutpost-com-547004.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/malutpost-com-547004.json",
-      "bytes": 101933,
+      "bytes": 106019,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:24.813Z",
-      "elapsedMs": 2995,
+      "updatedAt": "2027-01-01T16:59:39.076Z",
+      "elapsedMs": 2561,
       "error": null
     },
     {
@@ -935,10 +937,10 @@
       "source": "native",
       "feedUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/pikiranummat-com-52d02e.xml",
       "jsonUrl": "https://sietekmalut.github.io/rss-anywhere/feeds/pikiranummat-com-52d02e.json",
-      "bytes": 41966,
+      "bytes": 50524,
       "validated": true,
-      "updatedAt": "2027-01-01T08:46:27.587Z",
-      "elapsedMs": 5545,
+      "updatedAt": "2027-01-01T16:59:42.453Z",
+      "elapsedMs": 5897,
       "error": null
     },
     {
@@ -951,8 +953,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:22.828Z",
-      "elapsedMs": 609,
+      "updatedAt": "2027-01-01T16:59:36.981Z",
+      "elapsedMs": 350,
       "error": "Sumber membalas HTTP 400."
     },
     {
@@ -965,8 +967,8 @@
       "feedUrl": null,
       "jsonUrl": null,
       "validated": false,
-      "updatedAt": "2027-01-01T08:46:26.512Z",
-      "elapsedMs": 3723,
+      "updatedAt": "2027-01-01T16:59:39.920Z",
+      "elapsedMs": 3037,
       "error": "hasil build tidak valid: XML: tidak berisi item; JSON: tidak berisi item"
     }
   ]
